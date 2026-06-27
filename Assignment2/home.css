@@ -1,0 +1,93 @@
+body{
+    background-color: bisque;
+    font-family: 'Times New Roman', Times, serif;
+}
+.h_menu {
+    text-align: center ;
+    color: rgb(255, 255, 255);
+    background-color: rgb(82, 40, 0);
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -30px;
+    padding-bottom: 20px;
+}
+.h_menu h1{
+    font-size: 40px;
+}
+.h_menu p{
+   font-size: 16px;
+}
+.hl_menu{
+    background-color: rgb(181, 133, 87);
+    padding: 10px 0;
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -16px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: rgb(41, 29, 5);
+    word-spacing: 10px;
+    background-size: 100%;
+}
+.ac{
+    color: aliceblue;
+    text-decoration: none;
+}
+.ao{
+    color: aliceblue;
+    text-decoration: none;
+}
+.ab{
+    color: aliceblue;
+    text-decoration: none;
+}
+.m_menu{
+
+}
+.m_menu h2{
+    text-align: center;
+    color: #6d4830;
+    font-size: 30px;
+}
+#wwwwwwwwwwwwwwwwwwwwmenu{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0px;
+}
+#wwwwwwwwwwwwwwwwwwwwmenu article{
+    border: 1px solid gray;
+    margin: 20px;
+    padding:3px;
+    text-align: center;
+    border-radius: 8px ;
+    box-shadow: 0 2px 5px black;
+    background-color: aliceblue;
+}
+#wwwwwwwwwwwwwwwwwwwwmenu img{
+    width: 90%;
+    object-fit: cover;
+    border-radius: 10px; 
+}
+#wwwwwwwwwwwwwwwwwwwwmenu h3{
+    color:#903903;
+    font-size: 23px;
+}
+.Cp {
+    color: #a24304;
+    font-size: 20px;
+}
+.tx{
+    font-size: 15.5px;
+}
+.ft{
+background-color: #6d4830;
+text-align: center;
+padding: 10px 0;
+margin-bottom: -20px;
+margin-left: -20px;
+margin-right: -20px;
+color: aliceblue;
+}
+.hide{
+    display: none;
+}
